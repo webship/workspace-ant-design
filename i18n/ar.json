@@ -1,0 +1,12 @@
+{
+  "--install` from a sites folder (dev, test, sandboxes, demos):": "--install` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "` runs npm in its folder of the web container,": "` يشغّل npm في مجلده داخل حاوية الويب،",
+  "` says what the app is; `--npm": "` يعرض ما هو التطبيق؛ `--npm",
+  "` sets up webship-js with the Ant Design step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Ant Design؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-ant-design-project.sh": "`bash cmd-ant-design-project.sh",
+  "`bash cmd-tools-ant-design-cli.sh": "`bash cmd-tools-ant-design-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "in a DDEV project of type generic (the web container capped at 1 GB), built and served at https://": "في مشروع DDEV من النوع generic (حاوية الويب محدودة بـ 1 GB)، مبنيّ ومقدَّم على https://",
+  "Ant Design": "Ant Design",
+  "A builder for apps of the Ant Design component set (the test app of its step pack), and the tools of its container": "منشئ لتطبيقات مجموعة مكوّنات Ant Design (تطبيق الاختبار من حزمة خطواته)، وأدوات حاويته"
+}

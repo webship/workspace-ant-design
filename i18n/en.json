@@ -1,0 +1,10 @@
+[
+  "--install` from a sites folder (dev, test, sandboxes, demos):",
+  "` runs npm in its folder of the web container,",
+  "` says what the app is; `--npm",
+  "` sets up webship-js with the Ant Design step pack; `--run` runs the suite.",
+  "`bash cmd-ant-design-project.sh",
+  "`bash cmd-tools-ant-design-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "in a DDEV project of type generic (the web container capped at 1 GB), built and served at https://"
+]
