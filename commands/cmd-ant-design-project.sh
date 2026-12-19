@@ -22,7 +22,7 @@ distribution_name="ant-design";
 distribution_title="Ant Design";
 distribution_webroot="";
 
-ARGPARSE_DESCRIPTION="Build a ${distribution_title} project in __WORKSPACE__"
+ARGPARSE_DESCRIPTION="Build an ${distribution_title} project in __WORKSPACE__"
 # The args file comes with the plugin: core/scripts/plugins/ant-design/ is where plugins.sh --install puts it.
 source ${WORKSPACE_SCRIPTS}/plugins/ant-design/args/arg-ant-design.sh || exit 1 ;
 
